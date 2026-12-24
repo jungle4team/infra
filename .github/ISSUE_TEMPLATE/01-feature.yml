@@ -1,0 +1,47 @@
+name: "기능 추가·개선"
+description: "Docker Compose · DB · CI/CD"
+body:
+  - type: dropdown
+    id: repositories
+    attributes:
+      label: "관련 레포 (복수 선택 가능)"
+      multiple: true
+      options:
+        - Backend
+        - Frontend
+        - AI
+        - Infra
+  - type: textarea
+    id: goal
+    attributes:
+      label: "기능 설명"
+      placeholder: |
+        PostgreSQL 준비 상태 확인 추가
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: "할 일"
+      placeholder: |
+        - [ ] Compose에 DB 상태 검사 설정
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "완료 조건"
+      placeholder: |
+        - [ ] DB 연결 가능 시점에만 healthy 표시
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: "관련 이슈"
+      placeholder: |
+        선행 작업 · 다른 레포 이슈 링크
+  - type: textarea
+    id: references
+    attributes:
+      label: "대상 서비스 · 설정 항목 (선택)"
+      placeholder: |
+        대상 서비스 · 설정 항목 · 적용 환경
